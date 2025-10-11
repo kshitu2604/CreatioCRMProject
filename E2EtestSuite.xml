@@ -4,7 +4,7 @@
 
 
 	<listeners>
-		<listener class-name="com.creatio.crm.framework.listeners.TestListeners"></listener>
+		<listener class-name="com.creatio.crm.framework.listerners.TestListeners"></listener>
 	</listeners>
 	
 	

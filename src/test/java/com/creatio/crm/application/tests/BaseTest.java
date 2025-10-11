@@ -19,7 +19,7 @@ public class BaseTest extends BasePage {
 	
 	public LoginPageSteps loginPage;
 	
-	@BeforeMethod(alwaysRun=true, dependsOnMethods="setupBrowser")
+	@BeforeMethod(alwaysRun=true, dependsOnMethods="launchBrowser")
 	public void initializePages() {
 		WebDriver driver = BasePage.getDriver();
 		loginPage = new LoginPageSteps(driver);
