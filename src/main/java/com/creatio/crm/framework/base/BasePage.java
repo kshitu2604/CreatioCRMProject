@@ -37,7 +37,7 @@ public class BasePage {
 	
 	//Common method to close/tear down the browser.
 	@AfterMethod(alwaysRun = true)
-	public void CloseBrowser() {
+	public void closeBrowser() {
 		if (driver != null) {
 			driver.quit();
 		}

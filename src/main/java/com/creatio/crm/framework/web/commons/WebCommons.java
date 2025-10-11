@@ -22,7 +22,7 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.By;
 
 
-public class WebCommons {
+public class WebCommons extends BasePage {
 	//This class will contain all the common methods related to web Application automation using selenium.
 
 	public WebDriver driver = BasePage.getDriver();

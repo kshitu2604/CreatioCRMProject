@@ -1,5 +1,26 @@
 package com.creatio.crm.application.steps;
 
-public class HomePageSteps {
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import com.creatio.crm.application.elements.HomePageElements;
+
+public class HomePageSteps extends HomePageElements{
+	
+	public HomePageSteps(WebDriver driver) {
+		PageFactory.initElements(driver, this);		
+	}
+	
+	public String getLoginPageHeaderText() {
+	return HomePageHeader.getText();
+	}
+	
+	public void openCasesTab() {
+	    clickElement(Casestab);
+	}
+	
+	public void caserefresh() {
+		 clickElement(CaseRefreshbutton);
+	}
 
 }
